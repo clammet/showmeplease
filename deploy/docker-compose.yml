@@ -15,7 +15,7 @@
 
 services:
   app:
-    image: ghcr.io/clammet/showmeplease:latest@sha256:3c5a6ae4136e09cb55c53c6a0f4eb1fa42f286f04e76ea0ecda3de4c56c9bba6
+    image: ghcr.io/clammet/showmeplease:latest@sha256:e6e32eb72d745807866b96abd641171447586939f841caa4f6cc9f4716aa0503
     restart: unless-stopped
     ports:
       - "8080:8080"
